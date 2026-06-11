@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8483","authenticate","setup","2026-06-10","passed","2026-06-10","","..\utils\Auth.setup.js","",""
+"","15193","help","chromium","2026-06-10","passed","2026-06-10","","Help.spec.js","",""

@@ -1,0 +1,56 @@
+2026-06-11 10:50:27 [INFO]: Navigating to https://opensource-demo.orangehrmlive.com
+2026-06-11 10:50:34 [INFO]: Successfully navigates to https://opensource-demo.orangehrmlive.com
+2026-06-11 10:50:34 [INFO]: logging into application using userName as Admin
+2026-06-11 10:50:40 [INFO][chromium]: ==== TEST START: [@Smoke] Create Admin User in project chromium ====
+2026-06-11 10:50:41 [INFO][chromium]: ==== TEST START: [@Smoke] Adding a employee in project chromium ====
+2026-06-11 10:50:41 [INFO][chromium]: ==== TEST START: Adding a vacancy in project chromium ====
+2026-06-11 10:50:43 [INFO][chromium]: ==== TEST START: help in project chromium ====
+2026-06-11 10:50:45 [INFO][chromium]: Navigates to Recruitment page
+2026-06-11 10:50:46 [INFO][chromium]: Navigates to Admin page
+2026-06-11 10:50:47 [INFO][chromium]: Navigates to PIM page
+2026-06-11 10:50:52 [INFO][chromium]: Successfully navigates to Admin page.
+2026-06-11 10:50:52 [INFO][chromium]: Creating a admin user with employname as a and userName as Test1781155246755
+2026-06-11 10:50:52 [INFO][chromium]: Successfully navigates to Recruitment page.
+2026-06-11 10:50:52 [INFO][chromium]: Navigating to vacancies page.
+2026-06-11 10:50:53 [INFO][chromium]: Navigates to Admin User Guide page
+2026-06-11 10:50:54 [INFO][chromium]: Successfully navigates to Admin User Guide page.
+2026-06-11 10:50:54 [INFO][chromium]: Navigates to Employee User Guide page
+2026-06-11 10:50:54 [INFO][chromium]: Successfully navigates to Employee User Guide page.
+2026-06-11 10:50:54 [INFO][chromium]: Navigates to Mobile App page
+2026-06-11 10:50:54 [INFO][chromium]: Successfully navigates to PIM page.
+2026-06-11 10:50:54 [INFO][chromium]: Navigates to Add Employee page
+2026-06-11 10:50:55 [INFO][chromium]: Successfully navigates to Mobile App page.
+2026-06-11 10:50:55 [INFO][chromium]: Navigates to AWS guide page
+2026-06-11 10:50:55 [INFO][chromium]: Adding a vacancy.
+2026-06-11 10:50:56 [INFO][chromium]: Successfully navigates to AWS guide page.
+2026-06-11 10:50:56 [INFO][chromium]: Navigates to FAQs page
+2026-06-11 10:50:56 [INFO][chromium]: Successfully navigates to FAQs page.
+2026-06-11 10:50:56 [INFO][chromium]: ==== TEST END: help in project chromium ====
+2026-06-11 10:50:57 [INFO][chromium]: ==== TEST START: Verifying the menu in project chromium ====
+2026-06-11 10:50:58 [INFO][chromium]: Adding a New Employee with first name as Glenda,LastName as Schultz,EmplyId as 34077299.
+2026-06-11 10:50:59 [INFO][chromium]: Succesfully created the Admin user.
+2026-06-11 10:51:01 [INFO][chromium]: Added a new employee.
+2026-06-11 10:51:01 [INFO][chromium]: Navigates to Employee List page
+2026-06-11 10:51:03 [INFO][chromium]: Searching a Employee Id as 34077299
+2026-06-11 10:51:04 [INFO][chromium]: Navigates to Admin page
+2026-06-11 10:51:04 [INFO][chromium]: Verified PIM menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Recruitment menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Leave menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Time menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: ==== TEST END: [@Smoke] Adding a employee in project chromium ====
+2026-06-11 10:51:04 [INFO][chromium]: Verified MyInfo menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Performance menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Dashboard menu is visible.
+2026-06-11 10:51:05 [INFO][chromium]: Successfully navigates to Admin page.
+2026-06-11 10:51:06 [INFO][chromium]: Navigates to Recruitment page
+2026-06-11 10:51:06 [INFO][chromium]: Searching for a admin user with userName as Test1781155246755
+2026-06-11 10:51:06 [INFO][chromium]: successfully search for a admin user with userName as Test1781155246755
+2026-06-11 10:51:06 [INFO][chromium]: Successfully navigates to Recruitment page.
+2026-06-11 10:51:06 [INFO][chromium]: Navigating to vacancies page.
+2026-06-11 10:51:07 [INFO][chromium]: Getting the table value of Row 0 and column 1
+2026-06-11 10:51:07 [INFO][chromium]: Getting the table value of Row 0 and column 2
+2026-06-11 10:51:07 [INFO][chromium]: ==== TEST END: [@Smoke] Create Admin User in project chromium ====
+2026-06-11 10:51:09 [INFO][chromium]: Searching for a vacancy with Job title as Software Engineer and Vacancyname as Software Developer-329
+2026-06-11 10:51:09 [INFO][chromium]: successfully search for a vacancy with Job title as Software Engineer and Vacancyname as Software Developer-329
+2026-06-11 10:51:09 [INFO][chromium]: ==== TEST END: Verifying the menu in project chromium ====
+2026-06-11 10:51:10 [INFO][chromium]: ==== TEST END: Adding a vacancy in project chromium ====

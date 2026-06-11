@@ -1,0 +1,12 @@
+2026-06-11 10:50:40 [INFO][chromium]: ==== TEST START: [@Smoke] Create Admin User in project chromium ====
+2026-06-11 10:50:46 [INFO][chromium]: Navigates to Admin page
+2026-06-11 10:50:52 [INFO][chromium]: Successfully navigates to Admin page.
+2026-06-11 10:50:52 [INFO][chromium]: Creating a admin user with employname as a and userName as Test1781155246755
+2026-06-11 10:50:59 [INFO][chromium]: Succesfully created the Admin user.
+2026-06-11 10:51:04 [INFO][chromium]: Navigates to Admin page
+2026-06-11 10:51:05 [INFO][chromium]: Successfully navigates to Admin page.
+2026-06-11 10:51:06 [INFO][chromium]: Searching for a admin user with userName as Test1781155246755
+2026-06-11 10:51:06 [INFO][chromium]: successfully search for a admin user with userName as Test1781155246755
+2026-06-11 10:51:07 [INFO][chromium]: Getting the table value of Row 0 and column 1
+2026-06-11 10:51:07 [INFO][chromium]: Getting the table value of Row 0 and column 2
+2026-06-11 10:51:07 [INFO][chromium]: ==== TEST END: [@Smoke] Create Admin User in project chromium ====

@@ -1,0 +1,9 @@
+2026-06-11 10:50:41 [INFO][chromium]: ==== TEST START: [@Smoke] Adding a employee in project chromium ====
+2026-06-11 10:50:47 [INFO][chromium]: Navigates to PIM page
+2026-06-11 10:50:54 [INFO][chromium]: Successfully navigates to PIM page.
+2026-06-11 10:50:54 [INFO][chromium]: Navigates to Add Employee page
+2026-06-11 10:50:58 [INFO][chromium]: Adding a New Employee with first name as Glenda,LastName as Schultz,EmplyId as 34077299.
+2026-06-11 10:51:01 [INFO][chromium]: Added a new employee.
+2026-06-11 10:51:01 [INFO][chromium]: Navigates to Employee List page
+2026-06-11 10:51:03 [INFO][chromium]: Searching a Employee Id as 34077299
+2026-06-11 10:51:04 [INFO][chromium]: ==== TEST END: [@Smoke] Adding a employee in project chromium ====

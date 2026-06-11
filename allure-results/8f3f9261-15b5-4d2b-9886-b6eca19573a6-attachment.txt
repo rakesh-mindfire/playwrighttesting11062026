@@ -1,0 +1,11 @@
+2026-06-11 10:50:41 [INFO][chromium]: ==== TEST START: Adding a vacancy in project chromium ====
+2026-06-11 10:50:45 [INFO][chromium]: Navigates to Recruitment page
+2026-06-11 10:50:52 [INFO][chromium]: Successfully navigates to Recruitment page.
+2026-06-11 10:50:52 [INFO][chromium]: Navigating to vacancies page.
+2026-06-11 10:50:55 [INFO][chromium]: Adding a vacancy.
+2026-06-11 10:51:06 [INFO][chromium]: Navigates to Recruitment page
+2026-06-11 10:51:06 [INFO][chromium]: Successfully navigates to Recruitment page.
+2026-06-11 10:51:06 [INFO][chromium]: Navigating to vacancies page.
+2026-06-11 10:51:09 [INFO][chromium]: Searching for a vacancy with Job title as Software Engineer and Vacancyname as Software Developer-329
+2026-06-11 10:51:09 [INFO][chromium]: successfully search for a vacancy with Job title as Software Engineer and Vacancyname as Software Developer-329
+2026-06-11 10:51:10 [INFO][chromium]: ==== TEST END: Adding a vacancy in project chromium ====

@@ -1,0 +1,9 @@
+2026-06-11 10:50:57 [INFO][chromium]: ==== TEST START: Verifying the menu in project chromium ====
+2026-06-11 10:51:04 [INFO][chromium]: Verified PIM menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Recruitment menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Leave menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Time menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified MyInfo menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Performance menu is visible.
+2026-06-11 10:51:04 [INFO][chromium]: Verified Dashboard menu is visible.
+2026-06-11 10:51:09 [INFO][chromium]: ==== TEST END: Verifying the menu in project chromium ====
